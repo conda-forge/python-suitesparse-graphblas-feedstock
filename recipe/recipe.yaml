@@ -14,7 +14,7 @@ source:
   sha256: 6956247d2ce3c790eec71ffc3d93b5485b84e225c3316cdae44111615179ca3d
 
 build:
-  number: 0
+  number: 1
   skip: match(python, "<3.11")
   script:
     # The sdist ships a utils.c that was cythonized against numpy 2.5 and only compiles
